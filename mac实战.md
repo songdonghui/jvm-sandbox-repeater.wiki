@@ -24,6 +24,7 @@ sh install-repeater.sh
 ##repeater-console/repeater-console-start/src/main/resources/application.properties
 
 ！！并且根据数据库需要的表信息，在本地新建所有的表格。
+
 3、启动被测程序（sandbox对于被测程序无侵入，只是监听进程信息）
 # 下载源码
 git clone https://github.com/chenhengjie123/gs-rest-service
@@ -31,6 +32,7 @@ git clone https://github.com/chenhengjie123/gs-rest-service
 cd complete 
 mvn install && java -jar target/*.jar
 #注意，可以获取进程信息
+
 4、启动监听
 sh ~/sandbox/bin/sandbox.sh -p `ps -ef | grep "target/gs-rest-service-0.1.0.jar" | grep -v grep | awk '{print $2}'`
  -P 12580 # 可以不注明port
