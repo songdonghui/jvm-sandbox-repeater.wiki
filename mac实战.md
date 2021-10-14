@@ -1,5 +1,3 @@
-开源地址：
-https://github.com/alibaba/jvm-sandbox-repeater/blob/master/docs/user-guide-cn.md
 讲解视频 https://www.bilibili.com/video/av246096316/
 实战的项目介绍：https://testerhome.com/topics/25416
 https://my.oschina.net/asf/blog/4409960
@@ -8,13 +6,14 @@ https://my.oschina.net/asf/blog/4409960
 实战
 1、安装数据库：
 https://www.cnblogs.com/libiyangblog/p/5186904.html
-sql版本： 数据库密码：Sdh293611
+sql版本： 数据库密码：****
 macOS 11 (ARM, 64-bit), DMG Archive8.0.26413.8MDownload(mysql-8.0.26-macos11-arm64.dmg)
 
 2、下载sandbox并安装
 
-git clone https://github.com/alibaba/jvm-sandbox-repeater
+git clone ***
 #注解源码有部分接口错误，需要修改
+
 # 在 repeater 项目根目录进行
 mvn install -DskipTests && java -jar repeater-console/repeater-console-start/target/*.jar
 # 再 repeater 项目根目录得 bin 目录下执行
